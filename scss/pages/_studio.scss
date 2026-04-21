@@ -1,0 +1,128 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.studio-page {
+  .studio-intro {
+    padding: 150px 0;
+    @include mobile { padding: 80px 0; }
+
+    .wrapper {
+      display: flex; 
+      align-items: center; 
+      gap: 100px;
+      
+      @include mobile { 
+        flex-direction: column; 
+        gap: 50px; 
+      }
+
+      .text-box {
+        flex: 1;
+        .sub { 
+          color: $clr-point; 
+          font-weight: 700; 
+          letter-spacing: 3px; 
+          font-size: 14px;
+        }
+        h2 { 
+          font-size: 56px; 
+          line-height: 1.1; 
+          margin: 25px 0; 
+          color: $clr-main;
+          @include mobile { font-size: 38px; }
+        }
+        p { 
+          color: #666; 
+          line-height: 1.8; 
+          font-size: 17px;
+          word-break: keep-all;
+        }
+      }
+      .img-box { 
+        flex: 1.2; 
+        img { 
+          width: 100%; 
+          border-radius: 4px; 
+          box-shadow: 20px 20px 0px #f0f0f0; 
+        } 
+      }
+    }
+  }
+
+  .studio-stats {
+    background: #1a1a1a; 
+    padding: 100px 0;
+    color: #fff;
+
+    .stats-grid {
+      display: flex; 
+      justify-content: space-around; 
+      text-align: center;
+      
+      @include mobile {
+        flex-direction: column;
+        gap: 50px;
+      }
+
+      .stat-item {
+        strong { 
+          font-size: 54px; 
+          display: block; 
+          margin-bottom: 10px; 
+          color: $clr-point; 
+        }
+        span { 
+          font-size: 13px; 
+          color: #888; 
+          text-transform: uppercase; 
+          letter-spacing: 1px;
+        }
+      }
+    }
+  }
+
+  .studio-history {
+    padding: 150px 0;
+    @include mobile { padding: 80px 0; }
+
+    h3 { 
+      font-size: 32px; 
+      margin-bottom: 60px; 
+      text-align: center; 
+      letter-spacing: 2px;
+    }
+
+    .history-list {
+      max-width: 900px; 
+      margin: 0 auto;
+
+      .row {
+        display: flex; 
+        padding: 40px 0; 
+        border-bottom: 1px solid #eee;
+        align-items: baseline;
+
+        @include mobile {
+          flex-direction: column;
+          gap: 10px;
+          padding: 30px 0;
+        }
+
+        .year { 
+          width: 180px; 
+          font-weight: 800; 
+          color: $clr-main; 
+          font-size: 24px; 
+        }
+        .desc { 
+          flex: 1; 
+          color: #555; 
+          font-size: 18px;
+          word-break: keep-all;
+        }
+        
+        &:last-child { border-bottom: none; }
+      }
+    }
+  }
+}

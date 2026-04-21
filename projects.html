@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | SV Design Lab</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="inner">
+            <h1 class="logo"><a href="index.html">SV <span>Design Lab</span></a></h1>
+            <button class="m-menu-btn"><span></span><span></span><span></span></button>
+            <nav class="nav">
+                <ul>
+                    <li><a href="projects.html">PROJECTS</a></li>
+                    <li><a href="studio.html">STUDIO</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="projects-page">
+        <section class="container">
+            <div class="page-header">
+                <h2>Our Archive</h2>
+                <nav class="filter-nav" id="filter-btns">
+                    <button class="active" data-filter="all">ALL</button>
+                    <button data-filter="architecture">ARCHITECTURE</button>
+                    <button data-filter="interior">INTERIOR</button>
+                    <button data-filter="furniture">FURNITURE</button>
+                </nav>
+            </div>
+
+            <div class="grid-container" id="project-list">
+                <article class="project-card" data-type="architecture">
+                    <div class="img-box">
+                        <img src="https://picsum.photos/id/10/500/700" alt="P1">
+                        <div class="overlay"><span>VIEW PROJECT</span></div>
+                    </div>
+                    <div class="info">
+                        <span class="cate">ARCHITECTURE</span>
+                        <h4>SV Office Lab</h4>
+                        <p>창의적 업무를 위한 미니멀 오피스 빌딩</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-type="interior">
+                    <div class="img-box">
+                        <img src="https://picsum.photos/id/122/500/700" alt="P2">
+                        <div class="overlay"><span>VIEW PROJECT</span></div>
+                    </div>
+                    <div class="info">
+                        <span class="cate">INTERIOR</span>
+                        <h4>Modern Penthouse</h4>
+                        <p>빛과 여백의 미학을 담은 주거 공간</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-type="architecture">
+                    <div class="img-box">
+                        <img src="https://picsum.photos/id/192/500/700" alt="P3">
+                        <div class="overlay"><span>VIEW PROJECT</span></div>
+                    </div>
+                    <div class="info">
+                        <span class="cate">ARCHITECTURE</span>
+                        <h4>Nature House</h4>
+                        <p>자연과 경계가 없는 개방형 단독주택</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-type="furniture">
+                    <div class="img-box">
+                        <img src="https://picsum.photos/id/160/500/700" alt="P4">
+                        <div class="overlay"><span>VIEW PROJECT</span></div>
+                    </div>
+                    <div class="info">
+                        <span class="cate">FURNITURE</span>
+                        <h4>Minimal Wood Chair</h4>
+                        <p>SV Lab 자체 제작 한정판 체어</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-type="interior">
+                    <div class="img-box">
+                        <img src="https://picsum.photos/id/180/500/700" alt="P5">
+                        <div class="overlay"><span>VIEW PROJECT</span></div>
+                    </div>
+                    <div class="info">
+                        <span class="cate">INTERIOR</span>
+                        <h4>White Minimal Gallery</h4>
+                        <p>예술적 영감을 주는 갤러리형 인테리어</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-type="furniture">
+                    <div class="img-box">
+                        <img src="https://picsum.photos/id/20/500/700" alt="P6">
+                        <div class="overlay"><span>VIEW PROJECT</span></div>
+                    </div>
+                    <div class="info">
+                        <span class="cate">FURNITURE</span>
+                        <h4>Concrete Desk</h4>
+                        <p>거친 질감과 세련된 디자인의 조화</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="f-logo">SV <span>Design Lab</span></div>
+                <p class="copy">&copy; 2026 SV Design Lab. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.querySelector('.m-menu-btn');
+        const nav = document.querySelector('.nav');
+        menuBtn.addEventListener('click', () => {
+            menuBtn.classList.toggle('active');
+            nav.classList.toggle('active');
+        });
+
+        // 2. 프로젝트 필터링 기능
+        const filterBtns = document.querySelectorAll('#filter-btns button');
+        const projects = document.querySelectorAll('.project-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                // 필터 값 가져오기
+                const filterValue = btn.getAttribute('data-filter');
+
+                // 카드 숨기기/보이기
+                projects.forEach(item => {
+                    if (filterValue === 'all' || item.getAttribute('data-type') === filterValue) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

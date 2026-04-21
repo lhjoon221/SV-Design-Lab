@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio | SV Design Lab</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="inner">
+            <h1 class="logo"><a href="index.html">SV <span>Design Lab</span></a></h1>
+            <button class="m-menu-btn"><span></span><span></span><span></span></button>
+            <nav class="nav">
+                <ul>
+                    <li><a href="projects.html">PROJECTS</a></li>
+                    <li><a href="studio.html">STUDIO</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="studio-page">
+        <section class="studio-intro container">
+            <div class="wrapper">
+                <div class="text-box">
+                    <span class="sub">PHILOSOPHY</span>
+                    <h2>Think Space, <br>Live Better.</h2>
+                    <p>우리는 공간이 사람의 사고와 행동을 결정한다고 믿습니다. SV Design Lab은 미니멀리즘의 정수를 현대적인 감각으로 재해석하여, 단순히 보기 좋은 곳이 아닌 '살기 좋은' 공간을 연구합니다.</p>
+                </div>
+                <div class="img-box">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1000" alt="Studio Office">
+                </div>
+            </div>
+        </section>
+
+        <section class="studio-stats">
+            <div class="container stats-grid">
+                <div class="stat-item">
+                    <strong>10+</strong>
+                    <span>Years of Experience</span>
+                </div>
+                <div class="stat-item">
+                    <strong>150+</strong>
+                    <span>Completed Projects</span>
+                </div>
+                <div class="stat-item">
+                    <strong>12</strong>
+                    <span>Design Awards</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="studio-history container">
+            <h3>Our History</h3>
+            <div class="history-list">
+                <div class="row">
+                    <div class="year">2026</div>
+                    <div class="desc">SV Design Lab 신사옥 확장 이전 (Seoul, Gangnam)</div>
+                </div>
+                <div class="row">
+                    <div class="year">2024</div>
+                    <div class="desc">국제 인테리어 디자인 어워드(IDA) 금상 수상</div>
+                </div>
+                <div class="row">
+                    <div class="year">2021</div>
+                    <div class="desc">친환경 건축 소재 연구소(Eco-Lab) 설립</div>
+                </div>
+                <div class="row">
+                    <div class="year">2016</div>
+                    <div class="desc">SV Lab 디자인 스튜디오 설립</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="f-logo">SV <span>Design Lab</span></div>
+                <address>
+                    <p>서울특별시 강남구 테헤란로 (SV빌딩 5층)</p>
+                    <p>T. 02-1234-5678 | E. contact@svlab.com</p>
+                </address>
+                <p class="copy">&copy; 2026 SV Design Lab. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.querySelector('.m-menu-btn');
+        const nav = document.querySelector('.nav');
+        menuBtn.addEventListener('click', () => {
+            menuBtn.classList.toggle('active');
+            nav.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SV Design Lab | Architecture</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="wrap">
+        <header class="header">
+            <div class="inner">
+                <h1 class="logo">
+                    <a href="index.html">SV <span>Design Lab</span></a>
+                </h1>
+
+                <button class="m-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <nav class="nav">
+                    <ul>
+                        <li><a href="projects.html">PROJECTS</a></li>
+                        <li><a href="studio.html">STUDIO</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <section class="main-visual">
+            <div class="slogan">
+                <h2>Innovative Space</h2>
+                <p>우리는 공간의 본질을 연구합니다.</p>
+            </div>
+        </section>
+        <section class="projects container">
+            <h3 class="section-title">RECENT PROJECTS</h3>
+            <div class="grid-container">
+                <article class="project-card">
+                    <div class="img-box">
+                        <img src="https://picsum.photos/id/10/500/700" alt="프로젝트1">
+                    </div>
+                    <div class="info">
+                        <h4>Modern Penthouse</h4>
+                        <p>Interior Design / 2026</p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="img-box">
+                        <img src="https://picsum.photos/id/122/500/700" alt="프로젝트2">
+                    </div>
+                    <div class="info">
+                        <h4>SV Office Lab</h4>
+                        <p>Architecture / 2026</p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="img-box">
+                        <img src="https://picsum.photos/id/192/500/700" alt="프로젝트3">
+                    </div>
+                    <div class="info">
+                        <h4>Nature House</h4>
+                        <p>Interior Design / 2026</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="f-logo">SV <span>Design Lab</span></div>
+                <address>
+                    <p>서울특별시 강남구 테헤란로 (SV빌딩 5층)</p>
+                    <p>T. 02-1234-5678 | E. contact@svlab.com</p>
+                </address>
+                <p class="copy">&copy; 2026 SV Design Lab. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.querySelector('.m-menu-btn');
+        const nav = document.querySelector('.nav');
+
+        menuBtn.addEventListener('click', () => {
+            menuBtn.classList.toggle('active');
+            nav.classList.toggle('active'); 
+        });
+    </script>
+</body>
+
+</html>

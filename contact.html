@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | SV Design Lab</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="inner">
+            <h1 class="logo"><a href="index.html">SV <span>Design Lab</span></a></h1>
+            <button class="m-menu-btn"><span></span><span></span><span></span></button>
+            <nav class="nav">
+                <ul>
+                    <li><a href="projects.html">PROJECTS</a></li>
+                    <li><a href="studio.html">STUDIO</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contact-page">
+        <section class="container">
+            <div class="page-title">
+                <h2>Contact Us</h2>
+                <p>새로운 프로젝트를 계획 중이신가요? SV Design Lab이 함께하겠습니다.</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>Office</h3>
+                        <p>서울특별시 강남구 테헤란로 123 SV빌딩 5층</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Business Inquiry</h3>
+                        <p>T. 02-1234-5678</p>
+                        <p>E. project@svlab.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Follow Us</h3>
+                        <div class="sns-links">
+                            <a href="#">Instagram</a>
+                            <a href="#">LinkedIn</a>
+                            <a href="#">Pinterest</a>
+                        </div>
+                    </div>
+                    <div class="map-area">
+                        <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=1000" alt="Map Location">
+                    </div>
+                </div>
+
+                <div class="contact-form-area">
+                    <form class="contact-form" id="contactForm">
+                        <div class="input-row">
+                            <div class="input-box">
+                                <label>Name</label>
+                                <input type="text" placeholder="이름을 입력하세요" required>
+                            </div>
+                            <div class="input-box">
+                                <label>Email</label>
+                                <input type="email" placeholder="이메일을 입력하세요" required>
+                            </div>
+                        </div>
+                        <div class="input-box">
+                            <label>Subject</label>
+                            <input type="text" placeholder="문의 제목을 선택하거나 입력하세요">
+                        </div>
+                        <div class="input-box">
+                            <label>Message</label>
+                            <textarea rows="8" placeholder="프로젝트에 대한 간략한 설명을 남겨주세요" required></textarea>
+                        </div>
+                        <button type="submit" class="send-btn">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="f-logo">SV <span>Design Lab</span></div>
+                <p class="copy">&copy; 2026 SV Design Lab. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.querySelector('.m-menu-btn');
+        const nav = document.querySelector('.nav');
+        menuBtn.addEventListener('click', () => {
+            menuBtn.classList.toggle('active');
+            nav.classList.toggle('active');
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('메시지가 성공적으로 전송되었습니다. 곧 연락드리겠습니다!');
+            e.target.reset();
+        });
+    </script>
+</body>
+</html>
